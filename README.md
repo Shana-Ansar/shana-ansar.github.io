@@ -116,7 +116,7 @@ dialog::backdrop{background:rgba(6,4,20,.86);backdrop-filter:blur(4px)}
 </style>
 </head>
 <body>
-<header class="nav"><div class="wrap"><a class="logo" href="#top"></a>
+<header class="nav"><div class="wrap"><a class="logo" href="#top">Shana K A</a>
 <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nl">☰</button>
 <ul id="nl"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#project">Project</a></li><li><a href="#experience">Experience</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li></ul>
 <a class="btn primary" href="#contact">Contact me</a></div></header>
